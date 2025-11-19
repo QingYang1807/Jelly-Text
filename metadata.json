@@ -1,0 +1,5 @@
+{
+  "name": "Jelly Text Impact",
+  "description": "A physics-based text effect where the text 'IMPACT' reacts like jelly to mouse interactions using Verlet integration and spline rendering.",
+  "requestFramePermissions": []
+}
